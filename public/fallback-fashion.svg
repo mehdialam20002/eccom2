@@ -1,0 +1,8 @@
+<svg width="1200" height="1600" viewBox="0 0 1200 1600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="1600" fill="#2E3944"/>
+  <rect x="80" y="80" width="1040" height="1440" rx="48" fill="#124E66"/>
+  <circle cx="600" cy="520" r="180" fill="#D3D9D4" fill-opacity="0.18"/>
+  <path d="M430 980C430 865.125 523.125 772 638 772H562C676.875 772 770 865.125 770 980V1210H430V980Z" fill="#D3D9D4" fill-opacity="0.22"/>
+  <text x="600" y="1325" text-anchor="middle" fill="#D3D9D4" font-family="Arial, sans-serif" font-size="54" letter-spacing="8">NOOR MAHAL</text>
+  <text x="600" y="1395" text-anchor="middle" fill="#D3D9D4" font-family="Arial, sans-serif" font-size="28" letter-spacing="10">FASHION IMAGE</text>
+</svg>
